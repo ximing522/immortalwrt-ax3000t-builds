@@ -1,0 +1,7 @@
+905ac9d6f6fe58fc657cf52a804fbabb5dc4fd20aac2d6369380726a3931270c  firmware/immortalwrt-mediatek-filogic-xiaomi_mi-router-ax3000t-mtkuboot-initramfs-kernel.bin
+c712de430d140007b7abe311762b32c40e139f14a00017f6d6fcf23c75957c2f  firmware/immortalwrt-mediatek-filogic-xiaomi_mi-router-ax3000t-mtkuboot-squashfs-factory.bin
+1a43b184c8e3343f71d942c78a4e5308b2c50269d7f30f04c12224cec9076030  firmware/immortalwrt-mediatek-filogic-xiaomi_mi-router-ax3000t-mtkuboot-squashfs-sysupgrade.bin
+7772e6ccbf4a88143cae1b9b8ef7b5e10564018a33a899c72484f48799df9dde  hotfix-ipk/dnsmasq-full_2.93-r6_aarch64_cortex-a53.ipk
+cd0bb14edaf7775157d27c15270e6ab20be81107ce261d6122f42cf8e0550935  hotfix-ipk/luci-app-openclash_0.48.026_all.ipk
+4aaf0988c8e32ed01db97656fcde4502842fb6f10ee8c3e91ba98925afbe86af  hotfix-ipk/uhttpd-mod-ubus_2026.11.05~93b05e0b-r3_aarch64_cortex-a53.ipk
+134742d634be7b029a228f0d1e57538d589097488a2cb4caf22c9b927a4ac669  hotfix-ipk/uhttpd_2026.11.05~93b05e0b-r3_aarch64_cortex-a53.ipk
